@@ -864,4 +864,13 @@ Multi-fidelity evaluation controls computational expenditure, while the optimiza
 
 The overall objective is to develop a general-purpose, reproducible, and computationally efficient optimization framework for deep-learning-based image segmentation.
 
+## Author
+
+**Sourav Guha**
+
+## Disclaimer
+
+This repository is a research/academic project. The proposed benefits of AS-HMM-BO must be established through controlled experiments; they are not guaranteed by the framework design alone.
+
+
 **AS-HMM-BO: Adaptive optimization through hidden-state estimation and Bayesian search.**
